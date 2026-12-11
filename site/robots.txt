@@ -1,0 +1,22 @@
+# Allow all crawlers, including AI search crawlers: being cited is the goal.
+User-agent: *
+Allow: /
+Disallow: /thanks/
+Disallow: /thanks-contact/
+
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://thehowfar.com/sitemap.xml
