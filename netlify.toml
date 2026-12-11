@@ -1,0 +1,5 @@
+# thehowfar.com: plain static site, no build step.
+# Pages are pre-built and committed; see README-SITE.md.
+[build]
+  publish = "site"
+  command = ""
