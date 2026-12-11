@@ -1,0 +1,152 @@
+[
+ {
+  "buffer_post_id": "6b037c7cd864a01105043516",
+  "youtube_id": "4a67z5MwaIo",
+  "youtube_url": "https://www.youtube.com/shorts/4a67z5MwaIo",
+  "published": "2026-11-24",
+  "hook": "Confused in hospital?",
+  "title": "Confused in hospital? An AI that flags delirium risk",
+  "subtitle": "An AI that flags delirium risk",
+  "body": [
+   "Delirium is a sudden change in thinking and attention, and about a fifth of older people in hospital get it. An Austrian hospital had an AI go through the records of 2,002 people arriving on a ward for injuries, weighing things like age, past hospital stays and nurses' notes against what happened to more than 19,000 earlier patients. It flagged more than 8 in 10 of the people who went on to get delirium, along with about 1 in 4 who never did."
+  ],
+  "source": "Sources: JMIR Formative Research, 2026; NSW Agency for Clinical Innovation.",
+  "paper_url": "https://doi.org/10.2196/104907",
+  "slug": "confused-in-hospital-an-ai-that-flags-delirium-risk"
+ },
+ {
+  "buffer_post_id": "6b037d2cd864a01105047a99",
+  "youtube_id": "XWXH4JLe6_Q",
+  "youtube_url": "https://www.youtube.com/shorts/XWXH4JLe6_Q",
+  "published": "2026-11-26",
+  "hook": "AI checks your mammogram?",
+  "title": "AI checks your mammogram? More cancers found, more false alarms",
+  "subtitle": "More cancers found, more false alarms",
+  "body": [
+   "A screening service in Spain tested letting an AI go first on the mammograms of 31,301 women, while every scan was also checked the usual way. In every 1,000 women the AI approach found about 1 more cancer and flagged about 6 more who had no cancer. Of the scans it cleared alone, 11 had cancer, and the usual reading caught all of them."
+  ],
+  "source": "Source: Nature Medicine, 2026.",
+  "paper_url": "https://doi.org/10.1038/s41591-026-04277-x",
+  "slug": "ai-checks-your-mammogram-more-cancers-found-more-false"
+ },
+ {
+  "buffer_post_id": "6b037d2fc72676f5e96c2033",
+  "youtube_id": "K3eEa-cKk6o",
+  "youtube_url": "https://www.youtube.com/shorts/K3eEa-cKk6o",
+  "published": "2026-11-27",
+  "hook": "Heart out of rhythm?",
+  "title": "Heart out of rhythm? An AI test on 17,121 heart scans",
+  "subtitle": "An AI test on 17,121 heart scans",
+  "body": [
+   "Atrial fibrillation can come and go, so a short heartbeat recording can miss it. Researchers in Israel taught an AI with a hospital's stored heart ultrasounds, taken during normal rhythm, then tested it on scans from 17,121 other patients: it flagged about 8 in 10 people with atrial fibrillation already on record, and nearly 3 in 10 people with no record of it. It has only been tested at that one hospital so far."
+  ],
+  "source": "Source: European Heart Journal Digital Health, 2026.",
+  "paper_url": "https://doi.org/10.1093/ehjdh/ztag168",
+  "slug": "heart-out-of-rhythm-an-ai-test-on-17121"
+ },
+ {
+  "buffer_post_id": "6b037d58c72676f5e96c3762",
+  "youtube_id": "00KOZRH7CJE",
+  "youtube_url": "https://www.youtube.com/shorts/00KOZRH7CJE",
+  "published": "2026-11-30",
+  "hook": "Is it coeliac?",
+  "title": "Is it coeliac? An AI that reads gut biopsies",
+  "subtitle": "An AI that reads gut biopsies",
+  "body": [
+   "Coeliac disease is where eating gluten makes the immune system attack the gut. About 1 in 70 Australians have it, and most don't know. Researchers in Britain taught an AI with gut biopsy images from more than 8,000 adults, then tested it on 708 children being checked for coeliac disease. It found 4 in 5 of the children who had it, and wrongly flagged about 2 in 100 who didn't."
+  ],
+  "source": "Sources: eClinicalMedicine, 2026; Sydney Children's Hospitals Network.",
+  "paper_url": "https://doi.org/10.1016/j.eclinm.2026.104246",
+  "slug": "is-it-coeliac-an-ai-that-reads-gut-biopsies"
+ },
+ {
+  "buffer_post_id": "6b037d5bd5eabfb8cceb8208",
+  "youtube_id": "XqbuFuSYBqg",
+  "youtube_url": "https://www.youtube.com/watch?v=XqbuFuSYBqg",
+  "published": "2026-12-02",
+  "hook": "Is it sleep apnoea?",
+  "title": "Is it sleep apnoea? A chin sensor and AI versus the sleep study",
+  "subtitle": "A chin sensor and AI versus the sleep study",
+  "body": [
+   "Sleep apnoea is usually confirmed with an overnight sleep study. In a randomised trial of 849 adults in France, people who wore a chin sensor at home, with AI analysing their jaw movements, typically had a diagnosis in 15 days, compared with 106 days for the usual sleep study."
+  ],
+  "source": "Source: The Lancet Regional Health Europe, 2026.",
+  "paper_url": "https://doi.org/10.1016/j.lanepe.2026.101637",
+  "slug": "is-it-sleep-apnoea-a-chin-sensor-and-ai"
+ },
+ {
+  "buffer_post_id": "6b037d80a6de38de9ea14b66",
+  "youtube_id": "lvhOjS2z4tE",
+  "youtube_url": "https://www.youtube.com/shorts/lvhOjS2z4tE",
+  "published": "2026-12-04",
+  "hook": "Can AI spot dementia?",
+  "title": "Can AI spot dementia? What a clinic trial found",
+  "subtitle": "What a clinic trial found",
+  "body": [
+   "In a trial of 5,325 older patients at community clinics in one American city, an AI that went through medical records and alerted doctors did not raise dementia diagnoses on its own. Paired with a short patient questionnaire, about 15 in 100 were diagnosed within a year, against about 12 in 100 with usual care."
+  ],
+  "source": "Source: JAMA Network Open, 2025.",
+  "paper_url": "https://doi.org/10.1001/jamanetworkopen.2025.42222",
+  "slug": "can-ai-spot-dementia-what-a-clinic-trial-found"
+ },
+ {
+  "buffer_post_id": "6b037d84cc364169c1942f7e",
+  "youtube_id": "_QSei0X1cY8",
+  "youtube_url": "https://www.youtube.com/shorts/_QSei0X1cY8",
+  "published": "2026-12-06",
+  "hook": "Getting sicker in hospital?",
+  "title": "Getting sicker in hospital? An AI that tracks nurses' checks",
+  "subtitle": "An AI that tracks nurses' checks",
+  "body": [
+   "Nurses can sense a patient is getting sicker before the usual signs show it. In a randomised trial across 74 hospital units in the United States, an AI that tracked how nurses were checking on adult patients was linked to fewer deaths in hospital and more moves to intensive care."
+  ],
+  "source": "Source: Nature Medicine, 2025.",
+  "paper_url": "https://doi.org/10.1038/s41591-025-03609-7",
+  "slug": "getting-sicker-in-hospital-an-ai-that-tracks-nurses"
+ },
+ {
+  "buffer_post_id": "6b1a14da538875542b62ba5f",
+  "youtube_id": "TRg6Av7nQjM",
+  "youtube_url": "https://www.youtube.com/shorts/TRg6Av7nQjM",
+  "published": "2026-12-10",
+  "hook": "Is baby's heart OK?",
+  "title": "Is baby's heart OK? An AI tested on 877 stored pregnancy scans",
+  "subtitle": "An AI tested on 877 stored pregnancy scans",
+  "body": [
+   "Serious heart defects are often missed at the mid-pregnancy scan. Researchers tested an AI on 877 stored scans from the United States and France, and it flagged about 97 in 100 scans with a serious defect while wrongly flagging about 2 in 100 where specialists saw nothing suspicious. The study used stored scans and was funded by the tool's maker, so it has not yet been tried in everyday clinics."
+  ],
+  "source": "Source: Obstetrics & Gynecology, 2026.",
+  "paper_url": "https://doi.org/10.1097/AOG.0000000000006027",
+  "slug": "is-babys-heart-ok-an-ai-tested-on-877"
+ },
+ {
+  "buffer_post_id": "6b1b03de244e24c9f77fda9b",
+  "youtube_id": "m4CzIHGhiGs",
+  "youtube_url": "https://www.youtube.com/shorts/m4CzIHGhiGs",
+  "published": "2026-12-11",
+  "hook": "Missed heart attack?",
+  "title": "Missed heart attack? An AI tested on 24,511 stored heart tracings",
+  "subtitle": "An AI tested on 24,511 stored heart tracings",
+  "body": [
+   "Researchers in Sweden tested an AI on stored heart tracings from 24,511 people who came to emergency with chest pain. It caught about 1 in 2 of the heart attacks where an artery was fully blocked, the usual computer-measured warning pattern caught about 1 in 4, and the AI wrongly flagged about 1 in 100 people without one. It was a look back at old tracings, so nobody's care changed."
+  ],
+  "source": "Source: Journal of the American College of Emergency Physicians Open, 2026.",
+  "paper_url": "https://doi.org/10.1016/j.acepjo.2026.100473",
+  "slug": "missed-heart-attack-an-ai-tested-on-24511-stored"
+ },
+ {
+  "buffer_post_id": "6b1b03fb50fca4d99528c98d",
+  "youtube_id": "ywk3s83SYpo",
+  "youtube_url": "https://www.youtube.com/shorts/ywk3s83SYpo",
+  "published": "2026-12-11",
+  "hook": "Missed a polyp?",
+  "title": "Missed a polyp? An AI that boxes likely polyps, tested in an Italian trial",
+  "subtitle": "An AI that boxes likely polyps, tested in an Italian trial",
+  "body": [
+   "A positive home bowel test usually means a colonoscopy to look for polyps. In an Italian trial, an AI that boxed likely polyps on screen helped experienced doctors find more small growths, but it did not clearly change how often the larger or higher-risk ones were found."
+  ],
+  "source": "Source: United European Gastroenterology Journal, 2026.",
+  "paper_url": "https://doi.org/10.1002/ueg2.70176",
+  "slug": "missed-a-polyp-an-ai-that-boxes-likely-polyps"
+ }
+]
