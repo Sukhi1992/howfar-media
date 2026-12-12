@@ -148,5 +148,35 @@
   "source": "Source: United European Gastroenterology Journal, 2026.",
   "paper_url": "https://doi.org/10.1002/ueg2.70176",
   "slug": "missed-a-polyp-an-ai-that-boxes-likely-polyps"
+ },
+ {
+  "buffer_post_id": "6b1b041d244e24c9f77fe3a9",
+  "youtube_id": "a2PzHXVDPz8",
+  "youtube_url": "https://www.youtube.com/shorts/a2PzHXVDPz8",
+  "published": "2026-12-11",
+  "hook": "Is the hip broken?",
+  "title": "Is the hip broken? An AI tested on X-rays from 539 older emergency patients",
+  "subtitle": "An AI tested on X-rays from 539 older emergency patients",
+  "body": [
+   "Up to 17,100 Australians over 45 break a hip for the first time each year (AIHW), and some breaks are easy to miss on an X-ray. Researchers in Denmark checked an AI against hip X-rays from 539 older emergency patients: when it gave a clear answer, it caught 186 of 191 fractures and wrongly flagged 40 of 296 people without one."
+  ],
+  "source": "Source: Skeletal Radiology, 2026.",
+  "paper_url": "https://doi.org/10.1007/s00256-026-05370-5",
+  "slug": "is-the-hip-broken-an-ai-tested-on-x"
+ },
+ {
+  "buffer_post_id": "6b1b0430244e24c9f77fe662",
+  "youtube_id": "cMnFXoonDO4",
+  "youtube_url": "https://www.youtube.com/shorts/cMnFXoonDO4",
+  "published": "2026-12-11",
+  "hook": "Just a cough?",
+  "title": "Just a cough? An AI tested on 722 adults coughing into a smartphone",
+  "subtitle": "An AI tested on 722 adults coughing into a smartphone",
+  "body": [
+   "A cough that lingers can be a sign of COPD, a lung condition that around 1 in 13 Australians over 40 have. Researchers in Shanghai taught an AI with cough recordings, then tested it on 722 adults coughing into a smartphone in hospital. It picked up more than 9 in 10 who had COPD and wrongly flagged about 1 in 7 who didn't."
+  ],
+  "source": "Source: npj Primary Care Respiratory Medicine, 2026.",
+  "paper_url": "https://doi.org/10.1038/s41533-026-00486-6",
+  "slug": "just-a-cough-an-ai-tested-on-722-adults"
  }
 ]
