@@ -178,5 +178,35 @@
   "source": "Source: npj Primary Care Respiratory Medicine, 2026.",
   "paper_url": "https://doi.org/10.1038/s41533-026-00486-6",
   "slug": "just-a-cough-an-ai-tested-on-722-adults"
+ },
+ {
+  "buffer_post_id": "6b1b0443244e24c9f77fee43",
+  "youtube_id": "WsWCpI8TUEE",
+  "youtube_url": "https://www.youtube.com/shorts/WsWCpI8TUEE",
+  "published": "2026-12-12",
+  "hook": "Brain bleed missed?",
+  "title": "Brain bleed missed? An AI tested on 2,153 emergency head scans",
+  "subtitle": "An AI tested on 2,153 emergency head scans",
+  "body": [
+   "A Swiss university hospital quietly tested a commercial AI on 2,153 emergency head scans. It caught 84 in 100 brain bleeds, the trainee doctors on call caught about 96 in 100, and the AI raised more false alarms."
+  ],
+  "source": "Source: European Radiology, 2026.",
+  "paper_url": "https://doi.org/10.1007/s00330-026-12385-y",
+  "slug": "brain-bleed-missed-an-ai-tested-on-2153-emergency"
+ },
+ {
+  "buffer_post_id": "6b1b04564095f34b4594c005",
+  "youtube_id": "HNo77qBUVqQ",
+  "youtube_url": "https://www.youtube.com/shorts/HNo77qBUVqQ",
+  "published": "2026-12-13",
+  "hook": "Has the heart stopped?",
+  "title": "Has the heart stopped? An AI tested on 31,795 past emergency calls",
+  "subtitle": "An AI tested on 31,795 past emergency calls",
+  "body": [
+   "Researchers in South Korea taught an AI to follow the written records of emergency calls and flag a possible cardiac arrest, then tested it on 31,795 past calls. Within the first 60 seconds it flagged 8 in 10 of the cardiac arrests and about 8 in 100 other calls, and most of its alerts were false alarms. It has not been tried during real calls or compared with human call takers."
+  ],
+  "source": "Source: npj Digital Medicine, 2026.",
+  "paper_url": "https://doi.org/10.1038/s41746-026-02498-5",
+  "slug": "has-the-heart-stopped-an-ai-tested-on-31795"
  }
 ]
