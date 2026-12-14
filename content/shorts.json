@@ -208,5 +208,35 @@
   "source": "Source: npj Digital Medicine, 2026.",
   "paper_url": "https://doi.org/10.1038/s41746-026-02498-5",
   "slug": "has-the-heart-stopped-an-ai-tested-on-31795"
+ },
+ {
+  "buffer_post_id": "6b1b04e23c070797c73adaa6",
+  "youtube_id": "xK7u8YPPi3s",
+  "youtube_url": "https://www.youtube.com/shorts/xK7u8YPPi3s",
+  "published": "2026-12-14",
+  "hook": "A second stroke?",
+  "title": "A second stroke? A trial of an AI decision support system in 77 hospitals",
+  "subtitle": "A trial of an AI decision support system in 77 hospitals",
+  "body": [
+   "A randomised trial across 77 hospitals in China tested a decision support system that used AI to study brain scans and prompt doctors after a stroke. Within three months about 3 in 100 patients in those hospitals had a new stroke, heart attack or related death, against about 4 in 100 with usual care. Deaths were the same, and disability wasn't lower."
+  ],
+  "source": "Source: The BMJ, 2026.",
+  "paper_url": "https://doi.org/10.1136/bmj-2025-085810",
+  "slug": "a-second-stroke-a-trial-of-an-ai-decision"
+ },
+ {
+  "buffer_post_id": "6b1b04f9affe20aa213cdae5",
+  "youtube_id": "FkhZBeTeFIk",
+  "youtube_url": "https://www.youtube.com/shorts/FkhZBeTeFIk",
+  "published": "2026-12-14",
+  "hook": "Is that mole melanoma?",
+  "title": "Is that mole melanoma? An AI skin camera tested at two Queensland clinics",
+  "subtitle": "An AI skin camera tested at two Queensland clinics",
+  "body": [
+   "Australia has the highest melanoma rate in the world, so an AI that could judge a mole from a photo would matter here. At two Queensland skin cancer clinics, a skin camera with AI built in flagged about 63 in 100 confirmed melanomas and wrongly flagged about 46 in 100 spots that were not melanoma."
+  ],
+  "source": "Source: PeerJ, 2025.",
+  "paper_url": "https://doi.org/10.7717/peerj.19876",
+  "slug": "is-that-mole-melanoma-an-ai-skin-camera-tested"
  }
 ]
