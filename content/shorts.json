@@ -238,5 +238,35 @@
   "source": "Source: PeerJ, 2025.",
   "paper_url": "https://doi.org/10.7717/peerj.19876",
   "slug": "is-that-mole-melanoma-an-ai-skin-camera-tested"
+ },
+ {
+  "buffer_post_id": "6b1b050f50fca4d995293694",
+  "youtube_id": "JJM91bfkqE8",
+  "youtube_url": "https://www.youtube.com/shorts/JJM91bfkqE8",
+  "published": "2026-12-14",
+  "hook": "Is it broken?",
+  "title": "Is it broken? An AI tested on X-rays from 1,657 children in emergency",
+  "subtitle": "An AI tested on X-rays from 1,657 children in emergency",
+  "body": [
+   "Researchers at a German university hospital ran an AI that looks for broken bones over past X-rays from 1,657 children in emergency. It spotted more than 9 in 10 X-rays that had a break and wrongly flagged about 1 in 6 that had none, and junior doctors who saw its marks missed slightly fewer breaks."
+  ],
+  "source": "Source: European Radiology, 2025.",
+  "paper_url": "https://doi.org/10.1007/s00330-025-11554-9",
+  "slug": "is-it-broken-an-ai-tested-on-x-rays"
+ },
+ {
+  "buffer_post_id": "6b1b052550fca4d995293be2",
+  "youtube_id": "PsDoFgN_rYc",
+  "youtube_url": "https://www.youtube.com/shorts/PsDoFgN_rYc",
+  "published": "2026-12-15",
+  "hook": "Is it jaundice?",
+  "title": "Is it jaundice? An AI tested on phone photos of newborns' skin",
+  "subtitle": "An AI tested on phone photos of newborns' skin",
+  "body": [
+   "Researchers in Singapore had nurses photograph newborns' skin with a phone, then taught an AI to estimate jaundice levels from the colour. On babies it had not seen, it picked up 19 in 20 with a raised blood level and wrongly flagged 1 in 4 without, in a small test that has not yet been tried by parents at home."
+  ],
+  "source": "Source: JAMIA Open, 2025.",
+  "paper_url": "https://doi.org/10.1093/jamiaopen/ooaf165",
+  "slug": "is-it-jaundice-an-ai-tested-on-phone-photos"
  }
 ]
