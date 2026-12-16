@@ -268,5 +268,35 @@
   "source": "Source: JAMIA Open, 2025.",
   "paper_url": "https://doi.org/10.1093/jamiaopen/ooaf165",
   "slug": "is-it-jaundice-an-ai-tested-on-phone-photos"
+ },
+ {
+  "buffer_post_id": "6b1b0550244e24c9f7805e92",
+  "youtube_id": "eBp8eShL8GY",
+  "youtube_url": "https://www.youtube.com/shorts/eBp8eShL8GY",
+  "published": "2026-12-16",
+  "hook": "Wristband virus alert?",
+  "title": "Wristband virus alert? An AI tested in a trial of 17,825 adults in the Netherlands",
+  "subtitle": "An AI tested in a trial of 17,825 adults in the Netherlands",
+  "body": [
+   "A wristband that warns you before you feel sick sounds useful. In a randomised trial of 17,825 adults in the Netherlands, an AI using a sleep bracelet and a symptom diary alerted more than 9 in 10 people who caught COVID at some point, and more than 9 in 10 who didn't."
+  ],
+  "source": "Source: PLOS ONE, 2025.",
+  "paper_url": "https://doi.org/10.1371/journal.pone.0325116",
+  "slug": "wristband-virus-alert-an-ai-tested-in-a-trial"
+ },
+ {
+  "buffer_post_id": "6b1b053b244e24c9f780530d",
+  "youtube_id": "iCkbrhHBQ8g",
+  "youtube_url": "https://www.youtube.com/shorts/iCkbrhHBQ8g",
+  "published": "2026-12-16",
+  "hook": "Which embryo goes first?",
+  "title": "Which embryo goes first? An AI against 20 embryologists on 1,681 pairs of embryo photos",
+  "subtitle": "An AI against 20 embryologists on 1,681 pairs of embryo photos",
+  "body": [
+   "In fertility treatment, someone has to choose which embryo goes first. In a test on 1,681 pairs of embryo photos, an AI picked the embryo that went on to a pregnancy or birth about 70 times in 100, against about 68 in 100 for the average of 20 embryologists, who came very close when voting together. The test was run by the company that sells the AI and used stored photos, so it does not show whether using it means more babies."
+  ],
+  "source": "Source: Reproductive BioMedicine Online, 2026.",
+  "paper_url": "https://doi.org/10.1016/j.rbmo.2026.105502",
+  "slug": "which-embryo-goes-first-an-ai-against-20-embryologists"
  }
 ]
