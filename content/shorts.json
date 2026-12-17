@@ -298,5 +298,35 @@
   "source": "Source: Reproductive BioMedicine Online, 2026.",
   "paper_url": "https://doi.org/10.1016/j.rbmo.2026.105502",
   "slug": "which-embryo-goes-first-an-ai-against-20-embryologists"
+ },
+ {
+  "buffer_post_id": "6b1b11acca5a90a286ca35e8",
+  "youtube_id": "CWOOzVtsMyw",
+  "youtube_url": "https://www.youtube.com/shorts/CWOOzVtsMyw",
+  "published": "2026-12-17",
+  "hook": "Hidden tooth decay?",
+  "title": "Hidden tooth decay? Junior dentists with and without an AI on X-rays from 402 adults",
+  "subtitle": "Junior dentists with and without an AI on X-rays from 402 adults",
+  "body": [
+   "Tooth decay can start with no symptoms at all. In a test on X-rays from 402 adults in China, junior dentists found about 2 in 3 of the decayed teeth alone and more than 8 in 10 with an AI outlining suspect spots, while wrongly marking about 3 in 100 healthy teeth either way."
+  ],
+  "source": "Source: International Dental Journal, 2026.",
+  "paper_url": "https://doi.org/10.1016/j.identj.2026.109812",
+  "slug": "hidden-tooth-decay-junior-dentists-with-and-without-an"
+ },
+ {
+  "buffer_post_id": "6b1b1195ca5a90a286ca2ea1",
+  "youtube_id": "dUrNRgsnmRw",
+  "youtube_url": "https://www.youtube.com/shorts/dUrNRgsnmRw",
+  "published": "2026-12-17",
+  "hook": "Is it prostate cancer?",
+  "title": "Is it prostate cancer? 61 doctors read prostate scans from 360 men with and without an AI",
+  "subtitle": "61 doctors read prostate scans from 360 men with and without an AI",
+  "body": [
+   "Researchers in the Netherlands had 61 doctors from 17 countries check stored prostate scans from 360 men, with and without an AI's help. With the AI they caught about 97 in 100 serious cancers instead of about 94, and about half the men without one were still wrongly flagged either way."
+  ],
+  "source": "Source: JAMA Network Open, 2025.",
+  "paper_url": "https://doi.org/10.1001/jamanetworkopen.2025.15672",
+  "slug": "is-it-prostate-cancer-61-doctors-read-prostate-scans"
  }
 ]
