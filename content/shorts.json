@@ -328,5 +328,35 @@
   "source": "Source: JAMA Network Open, 2025.",
   "paper_url": "https://doi.org/10.1001/jamanetworkopen.2025.15672",
   "slug": "is-it-prostate-cancer-61-doctors-read-prostate-scans"
+ },
+ {
+  "buffer_post_id": "6b1b11c287a8e6ef897216b0",
+  "youtube_id": "3LopKubJsDM",
+  "youtube_url": "https://www.youtube.com/shorts/3LopKubJsDM",
+  "published": "2026-12-18",
+  "hook": "Less bowel prep?",
+  "title": "Less bowel prep? An AI checked phone photos in a trial of 513 people",
+  "subtitle": "An AI checked phone photos in a trial of 513 people",
+  "body": [
+   "Australians have around 1 million colonoscopies a year, and first comes bowel prep, a laxative drink that empties the bowel. In a randomised trial of 513 people at a hospital in China, an AI that checked a phone photo after each toilet trip let people drink about a fifth less, with bowels about as clean at the colonoscopy."
+  ],
+  "source": "Source: JMIR mHealth and uHealth, 2026.",
+  "paper_url": "https://doi.org/10.2196/77701",
+  "slug": "less-bowel-prep-an-ai-checked-phone-photos-in"
+ },
+ {
+  "buffer_post_id": "6b1b11d887a8e6ef897217cc",
+  "youtube_id": "LCk0zy2G990",
+  "youtube_url": "https://www.youtube.com/shorts/LCk0zy2G990",
+  "published": "2026-12-18",
+  "hook": "Are baby's hips OK?",
+  "title": "Are baby's hips OK? An AI ran during real hip ultrasound scans of 151 babies",
+  "subtitle": "An AI ran during real hip ultrasound scans of 151 babies",
+  "body": [
+   "Researchers in China trained an AI on hip ultrasound scans from 2,431 babies, then ran it during real scans of 151 more. It flagged all 6 babies whose hip was partly or fully out of joint and wrongly flagged 12 of the other 145, a small test that still needs repeating."
+  ],
+  "source": "Source: eClinicalMedicine, 2025.",
+  "paper_url": "https://doi.org/10.1016/j.eclinm.2025.103552",
+  "slug": "are-babys-hips-ok-an-ai-ran-during-real"
  }
 ]
