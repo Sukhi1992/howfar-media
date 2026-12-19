@@ -358,5 +358,35 @@
   "source": "Source: eClinicalMedicine, 2025.",
   "paper_url": "https://doi.org/10.1016/j.eclinm.2025.103552",
   "slug": "are-babys-hips-ok-an-ai-ran-during-real"
+ },
+ {
+  "buffer_post_id": "6b1b11ee77b2a2a4c5fbb407",
+  "youtube_id": "25quIk1Meq0",
+  "youtube_url": "https://www.youtube.com/shorts/25quIk1Meq0",
+  "published": "2026-12-18",
+  "hook": "Cervical cells missed?",
+  "title": "Cervical cells missed? Junior lab specialists with and without an AI in a trial in China",
+  "subtitle": "Junior lab specialists with and without an AI in a trial in China",
+  "body": [
+   "Checking cervical screening slides is slow, careful work. In a trial in China, junior lab specialists caught more of the abnormal slides when an AI pointed out suspicious cells, with about the same number of false alarms."
+  ],
+  "source": "Source: npj Digital Medicine, 2026.",
+  "paper_url": "https://doi.org/10.1038/s41746-026-02703-5",
+  "slug": "cervical-cells-missed-junior-lab-specialists-with-and-without"
+ },
+ {
+  "buffer_post_id": "6b1b120377b2a2a4c5fbb903",
+  "youtube_id": "QzuJFB_xpGU",
+  "youtube_url": "https://www.youtube.com/shorts/QzuJFB_xpGU",
+  "published": "2026-12-18",
+  "hook": "A collapsed lung?",
+  "title": "A collapsed lung? An AI and an emergency doctor on X-rays from 920 patients",
+  "subtitle": "An AI and an emergency doctor on X-rays from 920 patients",
+  "body": [
+   "A collapsed lung can be faint on a chest X-ray. Looking back at 920 emergency patients in Turkey who also had a CT scan, an AI had flagged 59 of 65 collapsed lungs and wrongly flagged 2 of 855 people without one, while one emergency doctor shown only the X-rays found 33 and caught 5 the AI missed."
+  ],
+  "source": "Source: Tomography, 2026.",
+  "paper_url": "https://doi.org/10.3390/tomography12100142",
+  "slug": "a-collapsed-lung-an-ai-and-an-emergency-doctor"
  }
 ]
